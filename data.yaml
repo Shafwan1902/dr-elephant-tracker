@@ -1,0 +1,8 @@
+path: C:/Users/user/Desktop/Final_Elephant_Dataset
+train: train/images
+val: valid/images
+test: test/images
+
+# Classes
+nc: 1
+names: ['elephant']

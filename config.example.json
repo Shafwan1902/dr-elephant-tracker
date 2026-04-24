@@ -1,0 +1,6 @@
+{
+  "camera_source": "rtsp://admin:password@192.168.1.100:554/Streaming/Channels/102",
+  "confidence": 0.85,
+  "username": "",
+  "password_hash": ""
+}

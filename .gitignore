@@ -1,0 +1,57 @@
+# ── Build outputs (PyInstaller) ──
+dist/
+build/
+*.spec
+
+# ── Dataset images (too large for GitHub) ──
+train/
+valid/
+test/
+Staged_Negative_Samples/
+
+# ── YOLO training runs & model weights ──
+runs/
+*.pt
+
+# ── Video files ──
+*.mp4
+
+# ── Alert evidence images ──
+alert_evidence/
+
+# ── Database ──
+detection_log.db
+
+# ── Python cache ──
+__pycache__/
+*.pyc
+
+# ── Misc large/binary files ──
+*.jpeg
+*.jpg
+*.png
+*.zip
+
+# ── Collected data ──
+collected_data/
+
+# ── Claude / IDE settings ──
+.claude/
+.vscode/
+.idea/
+
+# ── User config (contains password hash) ──
+config.json
+
+# ── Client-specific / internal docs ──
+CLIENT_SETUP_INSTRUCTIONS.txt
+cloud_upgrade_notes.txt
+siren_integration_notes.txt
+deployment_checklist.txt
+Manualreadme.txt
+Poster/
+
+# ── Misc internal files ──
+backup_zip.py
+data_collector.py
+stage_negatives.py
